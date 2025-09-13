@@ -1,0 +1,5 @@
+packages used:
+
+pandas
+sqlalchemy
+pyodbc
