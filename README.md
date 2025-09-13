@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Warehouse Sales ETL Project
 
 ## Project Overview
@@ -23,3 +24,7 @@ Data was cleaned, transformed, and loaded into SQL Server.
 - ETL pipeline creation
 - Data cleaning & transformation
 - SQL Server integration
+=======
+# warehouse-sales-etl
+ETL project: Cleaned warehouse sales data, performed transformations, and loaded into SQL Server using Python.
+>>>>>>> 8feaddad1dfe11603999fe6a7177e5ebd05c04f7
